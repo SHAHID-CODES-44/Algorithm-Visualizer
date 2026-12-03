@@ -6,12 +6,11 @@ Live app: https://algorithm-visualizer-nu-five.vercel.app/
 
 Sorting and recursion problems run step by step on your own data, with the code, the explanation and the complexity right next to the animation. No login, no backend, nothing to install.
 
-## Sorting (17 algorithms)
+## Sorting (19 algorithms)
 - Basic: Bubble, Selection, Insertion, Shell, Cocktail, Comb
 - Efficient: Merge, Quick, Heap
 - Non-comparison: Counting, Bucket, Radix
-- Hybrid and exotic: Tim, Intro, Cycle, Pancake, Bogo
-
+- Hybrid and exotic: Tim, Intro, Cycle, Pancake, Bogo, D Bogo, GNome
 ## Recursion (8 problems)
 - Factorial, Fibonacci, Sum of Array: a step ledger that builds row by row from the base case
 - Power (fast and simple): the same input solved two ways, so the call-count gap is visible
