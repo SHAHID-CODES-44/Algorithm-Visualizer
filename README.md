@@ -1,5 +1,7 @@
 # DSA Visualizer
 
+![alt text](public/App_Logo.png)
+
 Live app: https://algorithm-visualizer-nu-five.vercel.app/
 
 Sorting and recursion problems run step by step on your own data, with the code, the explanation and the complexity right next to the animation. No login, no backend, nothing to install.
