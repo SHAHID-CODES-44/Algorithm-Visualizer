@@ -93,5 +93,11 @@ npm run dev
 ## Author
 Built by Shahid. 
 GitHub: https://github.com/SHAHID-CODES-44
-Linked: Shahid Firozabad
-Greatest Software Developer
+LinkedIn: Shahid Firozabad
+Jr. Software Developer
+
+## Contributions
+ZS-zeeshan: https://github.com/ZS-zeeshan
+Sort: GNome Sort 
+#Commit : add sort visualization
+
