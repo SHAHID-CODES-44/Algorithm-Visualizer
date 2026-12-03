@@ -1,6 +1,6 @@
 # DSA Visualizer
 
-![alt text](public/App_Logo.png)
+[![DSA Visualizer](public/App_Logo.png)](https://algorithm-visualizer-nu-five.vercel.app/)
 
 Live app: https://algorithm-visualizer-nu-five.vercel.app/
 
